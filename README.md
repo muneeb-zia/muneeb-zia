@@ -1,4 +1,12 @@
-# Hi, I'm Muneeb 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Muneeb%20Ur%20Rehman%20Zia&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Agents%20%C2%B7%20RAG%20%C2%B7%20Computer%20Vision&descAlignY=58&descSize=18&animation=fadeIn" alt="Muneeb Ur Rehman Zia, AI Engineer" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Building+AI+agents+that+act+on+real+systems;Hybrid+RAG%2C+benchmarked+not+assumed;Voice+and+vision+assistants+in+Urdu;Open+to+remote+AI+engineering+roles" alt="Typing animation: what I build">
+</p>
+
+## Hi, I'm Muneeb 👋
 
 **AI Engineer** working on LLM agents, RAG systems and computer vision. BS Computer Science student at COMSATS University, based in Islamabad, Pakistan.
 
@@ -19,6 +27,10 @@ I also built the computer vision, RAG, voice and live market-data modules of **K
 
 ### Tools I use
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,ts,pytorch,opencv,fastapi,postgres,sqlite,docker,githubactions,git,linux,react" alt="Python, TypeScript, PyTorch, OpenCV, FastAPI, PostgreSQL, SQLite, Docker, GitHub Actions, Git, Linux, React">
+</p>
+
 **AI / ML:** LangGraph, LangChain, MCP, RAG (hybrid BM25 + dense, reranking), PyTorch, YOLOv8, ONNX Runtime, OpenCV, Whisper, Ollama
 **LLMs:** Claude, OpenAI, Gemini, Groq, local models
 **Backend:** Python, TypeScript, FastAPI, PostgreSQL, SQLite, REST APIs, webhooks, WhatsApp Cloud API
@@ -27,3 +39,12 @@ I also built the computer vision, RAG, voice and live market-data modules of **K
 ### Open to
 
 Remote AI engineering roles: agents, RAG, workflow automation and computer vision.
+
+### Contribution snake 🐍
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muneeb-zia/muneeb-zia/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/muneeb-zia/muneeb-zia/output/github-contribution-grid-snake.svg">
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" width="100%">
