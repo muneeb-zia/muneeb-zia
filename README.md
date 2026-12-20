@@ -1,6 +1,6 @@
 # Hi, I'm Muneeb 👋
 
-**AI Engineer** working on LLM agents, RAG systems and computer vision. BS Computer Science student at COMSATS University Islamabad, based in Islamabad, Pakistan.
+**AI Engineer** working on LLM agents, RAG systems and computer vision. BS Computer Science student at COMSATS University, based in Islamabad, Pakistan.
 
 I build AI systems that do real work: agents that act on production tools with human approval, retrieval that is benchmarked instead of assumed, and voice and vision assistants for people who don't read English.
 
@@ -22,7 +22,7 @@ I also built the computer vision, RAG, voice and live market-data modules of **K
 **AI / ML:** LangGraph, LangChain, MCP, RAG (hybrid BM25 + dense, reranking), PyTorch, YOLOv8, ONNX Runtime, OpenCV, Whisper, Ollama
 **LLMs:** Claude, OpenAI, Gemini, Groq, local models
 **Backend:** Python, TypeScript, FastAPI, PostgreSQL, SQLite, REST APIs, webhooks, WhatsApp Cloud API
-**Ops:** Docker, Render, Railway, GitHub Actions, Sentry
+**Ops:** Docker, Render, GitHub Actions, Sentry
 
 ### Open to
 
