@@ -31,10 +31,10 @@ I also built the computer vision, RAG, voice and live market-data modules of **K
   <img src="https://skillicons.dev/icons?i=python,ts,pytorch,opencv,fastapi,postgres,sqlite,docker,githubactions,git,linux,react" alt="Python, TypeScript, PyTorch, OpenCV, FastAPI, PostgreSQL, SQLite, Docker, GitHub Actions, Git, Linux, React">
 </p>
 
-**AI / ML:** LangGraph, LangChain, MCP, RAG (hybrid BM25 + dense, reranking), PyTorch, YOLOv8, ONNX Runtime, OpenCV, Whisper, Ollama
-**LLMs:** Claude, OpenAI, Gemini, Groq, local models
-**Backend:** Python, TypeScript, FastAPI, PostgreSQL, SQLite, REST APIs, webhooks, WhatsApp Cloud API
-**Ops:** Docker, Render, GitHub Actions, Sentry
+- **AI / ML:** LangGraph, LangChain, MCP, RAG (hybrid BM25 + dense, reranking), PyTorch, YOLOv8, ONNX Runtime, OpenCV, Whisper, Ollama
+- **LLMs:** Claude, OpenAI, Gemini, Groq, local models
+- **Backend:** Python, TypeScript, FastAPI, PostgreSQL, SQLite, REST APIs, webhooks, WhatsApp Cloud API
+- **Ops:** Docker, Render, GitHub Actions, Sentry
 
 ### Open to
 
@@ -43,8 +43,8 @@ Remote AI engineering roles: agents, RAG, workflow automation and computer visio
 ### Contribution snake 🐍
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muneeb-zia/muneeb-zia/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/muneeb-zia/muneeb-zia/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muneeb-zia/muneeb-zia/output/github-contribution-grid-snake-dark.svg?v=2">
+  <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/muneeb-zia/muneeb-zia/output/github-contribution-grid-snake.svg?v=2">
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" width="100%">
