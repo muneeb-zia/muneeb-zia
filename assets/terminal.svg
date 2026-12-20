@@ -1,20 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="344" viewBox="0 0 820 344" role="img" aria-label="Animated terminal: whoami, skills and shipped projects">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="344" viewBox="0 0 860 344" role="img" aria-label="Animated terminal: who I am, skills and what I shipped">
+<defs><linearGradient id="tb" x1="0" x2="1"><stop offset="0" stop-color="#ff6ac1"/><stop offset=".5" stop-color="#bd93f9"/><stop offset="1" stop-color="#8be9fd"/></linearGradient></defs>
 <style>text{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:15px;opacity:0}.l0{animation:f0 16.0s infinite}@keyframes f0{0%,3.8%{opacity:0;transform:translateX(-6px)}5.8%,94%{opacity:1;transform:none}100%{opacity:0}}.l1{animation:f1 16.0s infinite}@keyframes f1{0%,10.0%{opacity:0;transform:translateX(-6px)}12.0%,94%{opacity:1;transform:none}100%{opacity:0}}.l2{animation:f2 16.0s infinite}@keyframes f2{0%,16.2%{opacity:0;transform:translateX(-6px)}18.2%,94%{opacity:1;transform:none}100%{opacity:0}}.l3{animation:f3 16.0s infinite}@keyframes f3{0%,22.5%{opacity:0;transform:translateX(-6px)}24.5%,94%{opacity:1;transform:none}100%{opacity:0}}.l4{animation:f4 16.0s infinite}@keyframes f4{0%,28.7%{opacity:0;transform:translateX(-6px)}30.7%,94%{opacity:1;transform:none}100%{opacity:0}}.l5{animation:f5 16.0s infinite}@keyframes f5{0%,35.0%{opacity:0;transform:translateX(-6px)}37.0%,94%{opacity:1;transform:none}100%{opacity:0}}.l6{animation:f6 16.0s infinite}@keyframes f6{0%,41.2%{opacity:0;transform:translateX(-6px)}43.2%,94%{opacity:1;transform:none}100%{opacity:0}}.l7{animation:f7 16.0s infinite}@keyframes f7{0%,47.5%{opacity:0;transform:translateX(-6px)}49.5%,94%{opacity:1;transform:none}100%{opacity:0}}.l8{animation:f8 16.0s infinite}@keyframes f8{0%,53.8%{opacity:0;transform:translateX(-6px)}55.8%,94%{opacity:1;transform:none}100%{opacity:0}}.l9{animation:f9 16.0s infinite}@keyframes f9{0%,60.0%{opacity:0;transform:translateX(-6px)}62.0%,94%{opacity:1;transform:none}100%{opacity:0}}.l10{animation:f10 16.0s infinite}@keyframes f10{0%,66.2%{opacity:0;transform:translateX(-6px)}68.2%,94%{opacity:1;transform:none}100%{opacity:0}}
 .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}</style>
-<rect width="820" height="344" rx="12" fill="#0d1117" stroke="#30363d"/>
-<rect width="820" height="34" rx="12" fill="#161b22"/><rect y="22" width="820" height="12" fill="#161b22"/>
+<rect width="860" height="344" rx="12" fill="#0d1117" stroke="url(#tb)" stroke-width="2"/>
+<rect x="1" y="1" width="858" height="34" rx="11" fill="#161b22"/><rect x="1" y="22" width="858" height="12" fill="#161b22"/>
 <circle cx="22" cy="17" r="6" fill="#ff5f57"/><circle cx="42" cy="17" r="6" fill="#febc2e"/><circle cx="62" cy="17" r="6" fill="#28c840"/>
-<text x="410" y="22" text-anchor="middle" style="opacity:1;fill:#8b949e;font-size:13px">muneeb-zia: ~</text>
-<text class="l0" x="24" y="70"><tspan fill="#7ee787">muneeb@github</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
-<text class="l1" x="24" y="94"><tspan fill="#79c0ff">&gt; muneeb: AI engineer from Islamabad, Pakistan</tspan></text>
-<text class="l2" x="24" y="118"><tspan fill="#7ee787">muneeb@github</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">cat skills.txt</tspan></text>
-<text class="l3" x="24" y="142"><tspan fill="#79c0ff">&gt; agents | RAG | computer vision | voice AI</tspan></text>
-<text class="l4" x="24" y="166"><tspan fill="#7ee787">muneeb@github</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">python ship.py --to production</tspan></text>
-<text class="l5" x="24" y="190"><tspan fill="#56d364">[ok]</tspan><tspan fill="#c9d1d9"> Icinga AI agent with 48 tools, used by real engineers</tspan></text>
-<text class="l6" x="24" y="214"><tspan fill="#56d364">[ok]</tspan><tspan fill="#c9d1d9"> RAG hallucinations: 5 -&gt; 0 on a 55-query benchmark</tspan></text>
-<text class="l7" x="24" y="238"><tspan fill="#56d364">[ok]</tspan><tspan fill="#c9d1d9"> crop-disease models across 52 classes</tspan></text>
-<text class="l8" x="24" y="262"><tspan fill="#56d364">[ok]</tspan><tspan fill="#c9d1d9"> WhatsApp assistant that understands Urdu voice notes</tspan></text>
-<text class="l9" x="24" y="286"><tspan fill="#7ee787">muneeb@github</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">status</tspan></text>
-<text class="l10" x="24" y="310"><tspan fill="#f2cc60">&gt; open to remote AI engineering roles</tspan></text>
-<g class="l10" style="opacity:0"><rect class="cur" x="372" y="297" width="9" height="17" fill="#f2cc60"/></g>
+<text x="430" y="22" text-anchor="middle" style="opacity:1;fill:#8b949e;font-size:13px">muneeb-zia: ~</text>
+<text class="l0" x="24" y="70"><tspan fill="#ff79c6">muneeb</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#bd93f9">github</tspan><tspan fill="#8be9fd"> ~ </tspan><tspan fill="#50fa7b">❯ </tspan><tspan fill="#f8f8f2">whoami</tspan></text>
+<text class="l1" x="24" y="94"><tspan fill="#8be9fd">→ muneeb: AI engineer who ships to production</tspan></text>
+<text class="l2" x="24" y="118"><tspan fill="#ff79c6">muneeb</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#bd93f9">github</tspan><tspan fill="#8be9fd"> ~ </tspan><tspan fill="#50fa7b">❯ </tspan><tspan fill="#f8f8f2">cat skills.txt</tspan></text>
+<text class="l3" x="24" y="142"><tspan fill="#ff79c6">→ agents | RAG &amp; search | LLM evals | computer vision | speech AI</tspan></text>
+<text class="l4" x="24" y="166"><tspan fill="#ff79c6">muneeb</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#bd93f9">github</tspan><tspan fill="#8be9fd"> ~ </tspan><tspan fill="#50fa7b">❯ </tspan><tspan fill="#f8f8f2">python ship.py --to production</tspan></text>
+<text class="l5" x="24" y="190"><tspan fill="#50fa7b">✔ </tspan><tspan fill="#50fa7b">AI agent with 48 tools running inside a real monitoring product</tspan></text>
+<text class="l6" x="24" y="214"><tspan fill="#50fa7b">✔ </tspan><tspan fill="#ffb86c">retrieval precision 83.6% -&gt; 98.2%, hallucinations down to 0</tspan></text>
+<text class="l7" x="24" y="238"><tspan fill="#50fa7b">✔ </tspan><tspan fill="#bd93f9">vision models served on CPU at ~45 ms per image</tspan></text>
+<text class="l8" x="24" y="262"><tspan fill="#50fa7b">✔ </tspan><tspan fill="#ff6ac1">script-to-video engine backed by 900+ automated tests</tspan></text>
+<text class="l9" x="24" y="286"><tspan fill="#ff79c6">muneeb</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#bd93f9">github</tspan><tspan fill="#8be9fd"> ~ </tspan><tspan fill="#50fa7b">❯ </tspan><tspan fill="#f8f8f2">status</tspan></text>
+<text class="l10" x="24" y="310"><tspan fill="#f1fa8c">→ open to remote AI engineering roles</tspan></text>
+<g class="l10" style="opacity:0"><rect class="cur" x="356" y="297" width="9" height="17" fill="#f1fa8c"/></g>
 </svg>
